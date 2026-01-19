@@ -1,0 +1,27 @@
+version: 1
+dataset: demand_features
+owner: ml-platform
+
+schema:
+  - name: product_id
+    type: string
+    required: true
+
+  - name: avg_7d_demand
+    type: float
+    required: true
+
+  - name: avg_30d_demand
+    type: float
+    required: true
+
+  - name: demand_trend
+    type: float
+    required: true
+
+  - name: data_quality_score
+    type: float
+    required: true
+
+quality:
+  - rule: data_quality_score >= 0.95

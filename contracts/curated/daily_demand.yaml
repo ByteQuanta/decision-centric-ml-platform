@@ -1,0 +1,26 @@
+version: 1
+dataset: daily_demand
+owner: analytics
+freshness:
+  max_delay_hours: 24
+
+schema:
+  - name: date
+    type: date
+    required: true
+
+  - name: product_id
+    type: string
+    required: true
+
+  - name: total_demand
+    type: integer
+    required: true
+
+  - name: data_completeness_ratio
+    type: float
+    required: true
+
+quality:
+  - rule: total_demand >= 0
+  - rule: data_completeness_ratio >= 0.9

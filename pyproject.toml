@@ -1,0 +1,8 @@
+[project]
+name = "decision-centric-ml-platform"
+version = "0.1.0"
+description = "Decision-first ML system with data quality awareness"
+requires-python = ">=3.10"
+
+[tool.black]
+line-length = 88

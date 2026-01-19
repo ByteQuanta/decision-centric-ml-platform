@@ -1,0 +1,26 @@
+version: 1
+dataset: demand_events
+owner: data-platform
+freshness:
+  max_delay_hours: 6
+
+schema:
+  - name: event_time
+    type: timestamp
+    required: true
+
+  - name: product_id
+    type: string
+    required: true
+
+  - name: quantity
+    type: integer
+    required: true
+
+  - name: source
+    type: string
+    required: true
+
+quality:
+  - rule: quantity >= 0
+  - rule: product_id IS NOT NULL
